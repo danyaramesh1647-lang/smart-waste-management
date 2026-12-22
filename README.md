@@ -1,10 +1,10 @@
-# Smart Waste Management System (ReCircle)
+﻿# Smart Waste Management System (ReCircle)
 
 A MERN stack web application where citizens report uncollected garbage in their area and administrators track and update collection until the waste is collected.
 
 ## Live Links
-- Live application: <VERCEL_URL>
-- Backend API: <RENDER_URL>/api/health
+- Live application: https://smart-waste-management-taupe.vercel.app
+- Backend API: https://swms-api-t0ic.onrender.com/api/health
 
 ## Features
 **User**
